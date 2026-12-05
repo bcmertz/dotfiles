@@ -282,6 +282,7 @@ pacman-contrib
 pandoc-cli
 papirus-maia-icon-theme-git
 pass
+pass-audit
 patch
 patchutils
 pavucontrol
