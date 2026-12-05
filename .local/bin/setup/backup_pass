@@ -12,7 +12,7 @@ gpg --export -a $id > gpg-public.asc
 # backup and encrypt private key with passphrase
 gpg --export-secret-key -a $id > gpg-private.asc
 gpg -c gpg-private.asc # encrypt symmetrically
-shred gpg-private.asc # destroy plaintext private key
+shred -u gpg-private.asc # destroy plaintext private key
 
 # backup trust db
 gpg --export-ownertrust > reya-ownertrust-gpg.txt

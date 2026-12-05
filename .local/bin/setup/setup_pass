@@ -33,8 +33,8 @@ else
 fi
 
 # remove unencrypted private key
-shred gpg-private.asc
+shred -u gpg-private.asc
 
 # setup gpg trust db
-shred ~/.gnupg/trustdb.gpg
+shred -u ~/.gnupg/trustdb.gpg
 gpg --import-ownertrust reya-ownertrust-gpg.txt
