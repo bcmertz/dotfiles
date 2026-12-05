@@ -305,7 +305,6 @@ poppler-glib
 powertop
 ppp
 pptpclient
-pulsar-bin
 putty
 pv
 python
