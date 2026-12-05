@@ -2,7 +2,6 @@
 accountsservice
 acpi
 acpid
-adobe-reader-11
 adobe-source-han-sans-cn-fonts
 adobe-source-han-sans-jp-fonts
 adobe-source-han-sans-kr-fonts
@@ -19,7 +18,7 @@ archlinux-keyring
 arduino
 arduino-avr-core
 arduino-cli
-arduino-mk
+arduino-mk-git
 aspell-en
 autoconf
 automake
@@ -61,14 +60,12 @@ ctags
 cups
 cups-pdf
 debugedit
-deepin-music
 device-mapper
 dfc
 dhclient
 dhcpcd
 dialog
 dict-gcide
-dict-wn
 dictd
 diffutils
 diylc
@@ -86,7 +83,6 @@ dunst
 dvd+rw-tools
 e2fsprogs
 easyeffects
-easyeffects-presets
 easytag
 ecryptfs-utils
 efibootmgr
@@ -101,7 +97,7 @@ eos-log-tool
 eos-packagelist
 eos-quickstart
 eos-rankmirrors
-epdfview
+epdfview-git
 etcher-bin
 ethtool
 ex-vi-compat
@@ -134,7 +130,6 @@ glances
 gnome-clocks
 gnome-control-center
 gnome-maps
-gnome-screensaver
 gnome-screenshot
 gnome-shell
 gnome-tweaks
@@ -204,7 +199,7 @@ libgsf
 libinput-gestures
 libopenraw
 libreoffice-still
-librewolf-bin
+librewolf
 libtool
 libva-utils
 libva-vdpau-driver
@@ -240,7 +235,6 @@ mkinitcpio
 mkinitcpio-busybox
 mkinitcpio-nfs-utils
 mkinitcpio-openswap
-moc
 modemmanager
 mokutil
 monero-gui
@@ -268,6 +262,7 @@ newsboat
 nfs-utils
 nilfs-utils
 nmap
+nodejs
 noto-color-emoji-fontconfig
 noto-fonts
 noto-fonts-emoji
@@ -341,7 +336,6 @@ ruby
 ruff
 rust
 s-nail
-sbxkb
 scrot
 sed
 sg3_utils
