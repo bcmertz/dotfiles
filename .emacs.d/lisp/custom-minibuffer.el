@@ -243,12 +243,9 @@
   :config
   ;; Optionally configure preview. The default value
   ;; is 'any, such that any key triggers the preview.
-  (setq consult-preview-key nil)
-  (consult-customize consult-line :preview-key 'any)
-  (consult-customize consult-theme :preview-key "C-<return>")
-  (if (fboundp 'my-change-theme)
-      (consult-customize my-change-theme :preview-key "C-<return>"))
+  (setq consult-preview-key "C-<return>")
   (setq consult-line-start-from-top nil)
+  (consult-customize consult-line :preview-key 'any)
   (consult-customize consult-buffer :history nil)
 
   ;; speed up consult async searches
