@@ -6,6 +6,9 @@
 ;;;
 ;;; Code:
 
+;; ensure emacs loads the most recent byte-compiled files
+(setq load-prefer-newer t)
+
 (use-package comp-run
   :straight (:type built-in)
   :config
