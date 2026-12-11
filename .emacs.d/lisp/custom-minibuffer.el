@@ -57,10 +57,7 @@
               ("<prior>" . vertico-scroll-down))
   :config
   (setq vertico-preselect 'first)
-  (setq vertico-count num-cands)
-  :hook
-  (minibuffer-setup . (lambda () (interactive) (pixel-scroll-precision-mode -1)))
-  (minibuffer-exit . (lambda () (interactive) (pixel-scroll-precision-mode 1))))
+  (setq vertico-count num-cands))
 
 (defun sort-directories-first (files)
   "Sort directories before FILES."
