@@ -303,7 +303,6 @@ plocate
 polybar
 poppler-data
 poppler-glib
-powertop
 ppp
 pptpclient
 putty
