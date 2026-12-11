@@ -269,5 +269,9 @@ Do this ARG many times."
   :after highlight-changes
   :straight (highlight-unsaved :type nil :local-repo "~/.emacs.d/lisp/lib/highlight-unsaved"))
 
+(use-package highlight-codetags
+  :straight (highlight-codetags :type nil :local-repo "~/.emacs.d/lisp/lib/highlight-codetags")
+  :hook (prog-mode . highlight-codetags-mode))
+
 (provide 'custom-editing)
 ;;; custom-editing.el ends here
