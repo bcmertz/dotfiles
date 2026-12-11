@@ -66,6 +66,9 @@
      (list (point)
            (line-end-position)))))
 
+;; speed up showing parens
+(setq show-paren-delay 0.05)
+
 ;; sexpr wrapping
 (use-package smartparens
   :defer t
