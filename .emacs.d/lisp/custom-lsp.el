@@ -97,15 +97,16 @@
                '(python-mode . ("rass" "python"))  ;; install `pipx install rassumfrassum ty ruff`
                ;; '(python-mode . ("ty" "server"))
                )
-  (setq eglot-code-action-indications '()) ;; set how eglot lets you know there are code actions
-  (setq eglot-autoshutdown t)  ; Shut down after killing last managed buffer
 
-  ;; speedup eglot
+  ;; speed up eglot
   ;;
-  ;; don't keep eglot events JSON-RPC data
-  (setq eglot-events-buffer-config '(:size 0 :format short))
-  ;; silence long-running process notifications
-  (setq eglot-report-progress nil)
+  ;; https://www.jamescherti.com/emacs-eglot-performance/
+  (setq eglot-autoshutdown t ;; shut down after killing last managed buffer
+        eglot-sync-connect nil ;; don't block emeacs while lsp initializes
+        eglot-events-buffer-config '(:size 0 :format short) ;; disable event logging
+        eglot-max-file-watches 5000 ;; limit number of files eglot watches
+        eglot-report-progress nil ;; silence long-running process notifications
+        eglot-code-action-indications nil) ;; disable automatic code action indicators to reduce background polling
 
   ;; don't use these eglot server features
   (setq eglot-ignored-server-capabilities '(:documentHighlightProvider   ;; remove bold from occurrences of variable under cursor and type hints
