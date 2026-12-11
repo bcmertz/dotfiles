@@ -14,6 +14,9 @@
 ;; If a popup does happen, don't resize windows to be equal-sized
 (setq even-window-sizes nil)
 
+;; speed up how the wm handles frame sizes during startup
+(setq frame-inhibit-implied-resize t)
+
 (use-package windmove
   :after org
   :straight (:type built-in)
