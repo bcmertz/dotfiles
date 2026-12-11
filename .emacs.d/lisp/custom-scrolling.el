@@ -11,8 +11,13 @@
 (set-default 'truncate-lines t)
 
 ;; mouse smooth scrolling
-(pixel-scroll-precision-mode t)
-(setq pixel-scroll-precision-interpolate-page nil)
+(use-package pixel-scroll-precision
+  :defer t
+  :straight (:type built-in)
+  :init
+  (pixel-scroll-precision-mode t)
+  :config
+  (setq pixel-scroll-precision-interpolate-page nil))
 
 ;; cursor scrolling
 (setq scroll-margin 1
