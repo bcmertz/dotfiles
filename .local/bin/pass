@@ -1,0 +1,5 @@
+#!/bin/sh
+
+clipctl disable
+/usr/bin/pass "$@"
+clipctl enable

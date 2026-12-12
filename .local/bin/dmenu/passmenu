@@ -18,8 +18,7 @@ password=$(printf '%s\n' "${password_files[@]}" | dmenu -bw 3 -c -i -l 10 "$@")
 [[ -n $password ]] || exit
 
 if [[ $typeit -eq 0 ]]; then
-	pass show -c "$password" 2>/dev/null
+	~/.local/bin/pass show -c "$password" 2>/dev/null
 else
-	pass show "$password" | { IFS= read -r pass; printf %s "$pass"; } |
-		xdotool type --clearmodifiers --file -
+	~/.local/bin/pass show "$password" | { IFS= read -r pass; printf %s "$pass"; } | $xdotool
 fi
