@@ -25,6 +25,7 @@
   :config
   (setq ispell-program-name "aspell")
   (setq ispell-dictionary "en_US")
+  (setq ispell-quietly t)
   (setq ispell-personal-dictionary (expand-file-name (concat "ispell/" ispell-dictionary ".pws")
                                                      user-emacs-directory))
   (which-key-add-key-based-replacements "C-c i" "spell checking")
@@ -37,6 +38,9 @@
   :bind (("C-c i B" . flyspell-buffer)
          ("C-c i f" . flyspell-mode))
   :config
+  ;; don't let flyspell message unnecessarily
+  (setq flyspell-issue-message-flag nil)
+  (setq flyspell-issue-welcome-flag nil)
   ;; add corrections to abbrev_defs for automatic correction
   (setq flyspell-abbrev-p t))
 
@@ -177,9 +181,6 @@
 (apply-if-gui 'set-C-i)
 ;; check spelling of region
 (global-set-key (kbd "M-i") 'ispell-region)
-
-(use-package define-word
-  :defer t)
 
 (provide 'custom-spelling)
 ;;; custom-spelling.el ends here
