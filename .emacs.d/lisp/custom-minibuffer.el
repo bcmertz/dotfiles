@@ -93,10 +93,7 @@
             (consult-line (:not posframe) (vertico-cycle . t))))
     (setq vertico-multiform-categories
           '((consult-grep (:not posframe) buffer)
-            (file posframe (lambda (_) (progn
-                                         (define-key vertico-map "/" #'vertico-directory-enter)
-                                         (setq-local vertico-sort-override-function 'sort-directories-first))))
-            (t posframe (lambda (_) (define-key vertico-map "/" #'self-insert-command))))))
+            (file posframe (lambda (_) (setq-local vertico-sort-override-function 'sort-directories-first))))))
 
   (defun my-vertico-regular-config (_)
     "My vertico regular config."
@@ -105,10 +102,7 @@
             (consult-line (vertico-cycle . t))))
     (setq vertico-multiform-categories
           '((consult-grep buffer)
-            (file (lambda (_) (progn
-                                (define-key vertico-map "/" #'vertico-directory-enter)
-                                (setq-local vertico-sort-override-function 'sort-directories-first))))
-            (t (lambda (_) (define-key vertico-map "/" #'self-insert-command))))))
+            (file (lambda (_) (setq-local vertico-sort-override-function 'sort-directories-first))))))
 
   (apply-if-gui 'my-vertico-posframe-config 'my-vertico-regular-config))
 
