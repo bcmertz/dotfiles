@@ -73,7 +73,9 @@
   ;; (add-to-list 'completion-at-point-functions #'cape-symbol)
   ;; (add-to-list 'completion-at-point-functions #'cape-line)
   :config
+  ;; when using cape-dict, setup separate popup with dictionary info
   (defun text--company-doc-buffer (word)
+    "Create and return a buffer containing the definition of WORD."
     (with-current-buffer (get-buffer-create "*word-definition*")
       (erase-buffer)
       (fundamental-mode)
