@@ -80,6 +80,7 @@
   ;; to decide if this is desirable behavior and what configurations to use
   ;;
   ;; Configuration:
+  ;;
   ;; magit should not preselect so we can by default select directory
   ;; consult-line cycles and in minibuffer so we don't hide text
   ;; all consult grep like commands (grep / ripgrep / git grep) take place in dedicated buffer
