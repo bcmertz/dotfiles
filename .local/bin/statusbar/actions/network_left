@@ -4,6 +4,10 @@
 
 # wifi strength notification
 signal=$(awk 'NR==3 {printf("%.0f%%\n",$3*10/7)}' /proc/net/wireless)
-notify-send $signal
+notify-send "$signal"
+
+# wifi speed notification
+speed=$(speedtest)
+notify-send "$speed"
 
 #nm-connection-editor

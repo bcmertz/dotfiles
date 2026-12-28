@@ -345,7 +345,6 @@ siji-ttf
 slurp
 smartmontools
 sof-firmware
-speedtest-cli
 sshfs
 subversion
 sudo

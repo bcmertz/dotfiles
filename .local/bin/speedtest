@@ -1,0 +1,17 @@
+#!/bin/sh
+#
+# test network speed over one second
+
+prev_rx=$(cat /sys/class/net/wlan0/statistics/rx_bytes)
+prev_tx=$(cat /sys/class/net/wlan0/statistics/tx_bytes)
+sleep 1
+new_rx=$(cat /sys/class/net/wlan0/statistics/rx_bytes)
+new_tx=$(cat /sys/class/net/wlan0/statistics/tx_bytes)
+
+speed_up=$(("$new_rx" - "$prev_rx"))
+speed_down=$(("$new_tx" - "$prev_tx"))
+
+up_fmt=$(echo $speed_up | numfmt --to=iec)
+down_fmt=$(echo $speed_down | numfmt --to=iec)
+
+echo "up: $up_fmt, down: $down_fmt"
