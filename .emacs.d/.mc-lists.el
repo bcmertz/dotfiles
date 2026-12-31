@@ -34,6 +34,7 @@
 
 (setq mc/cmds-to-run-once
       '(
+        centaur-tabs-backward
         counsel-M-x
         counsel-find-file
         custom-undo
