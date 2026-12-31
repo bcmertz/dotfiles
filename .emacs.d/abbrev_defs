@@ -1,6 +1,4 @@
 ;; -*- coding: utf-8; lexical-binding: t -*-
-;; misspellings from https://en.wikipedia.org/wiki/Wikipedia:Lists_of_common_misspellings
-;; source - https://www.masteringemacs.org/article/correcting-typos-misspellings-abbrev
 (define-abbrev-table 'global-abbrev-table
   '(
     ("abandonned" "abandoned" nil :count 1)
@@ -391,7 +389,7 @@
     ("arguement" "argument" nil :count 1)
     ("arguements" "arguments" nil :count 1)
     ("arised" "arose" nil :count 1)
-    ("arival" "arrival" nil :count 1)
+    ("arival" "arrival" nil :count 3)
     ("armamant" "armament" nil :count 1)
     ("armistace" "armistice" nil :count 1)
     ("arogant" "arrogant" nil :count 1)
@@ -3737,7 +3735,7 @@
     ("theyre" "they're" nil :count 1)
     ("thgat" "that" nil :count 1)
     ("thge" "the" nil :count 1)
-    ("thier" "their" nil :count 1)
+    ("thier" "their" nil :count 2)
     ("thign" "thing" nil :count 1)
     ("thigns" "things" nil :count 1)
     ("thigsn" "things" nil :count 1)
@@ -3761,7 +3759,7 @@
     ("thru" "through" nil :count 1)
     ("thsi" "this" nil :count 1)
     ("thsoe" "those" nil :count 1)
-    ("thta" "that" nil :count 1)
+    ("thta" "that" nil :count 2)
     ("thyat" "that" nil :count 1)
     ("tihkn" "think" nil :count 1)
     ("tihs" "this" nil :count 1)
@@ -4106,3 +4104,10 @@
     ("yuo" "you" nil :count 1)
     ("zeebra" "zebra" nil :count 1)
    ))
+
+(define-abbrev-table 'org-mode-abbrev-table
+  '(
+    ("infrastruture" "infrastructure" nil :count 0)
+    ("surveilance" "surveillance" nil :count 0)
+   ))
+
