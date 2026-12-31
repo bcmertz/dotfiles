@@ -2,7 +2,6 @@
 #
 # brightness
 
-# brightness=$(xbacklight -get | cut -d '.' -f 1)
 brightness=$(brightnessctl | awk 'FNR == 2 {print}' | awk '{print $4}' | tr -d '(%)')
 icon="🔆"
 

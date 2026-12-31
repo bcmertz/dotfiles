@@ -30,14 +30,14 @@ function do_toggle {
 function redshift_toggle {
     if grep 'use_redshift=true' ~/.config/oled-linux.conf >/dev/null; then
         sed -i "/use_redshift/s/use_redshift=true/use_redshift=false/" ~/.config/oled-linux.conf
-        xbacklight -dec 5 && xbacklight -inc 5
+        brightnessctl set 5%- && brightnessctl set 5%+
         notify-send "redshift off"
         if [ $# > 0 ]; then
             $1
         fi
     else
         sed -i "/use_redshift/s/use_redshift=false/use_redshift=true/" ~/.config/oled-linux.conf
-        xbacklight -dec 5 && xbacklight -inc 5
+        brightnessctl set 5%- && brightnessctl set 5%+
         notify-send "redshift on"
         if [ $# > 0 ]; then
             $1

@@ -452,7 +452,6 @@ xkb-switch
 xl2tpd
 xorg-server
 xorg-twm
-xorg-xbacklight
 xorg-xdpyinfo
 xorg-xev
 xorg-xfd
