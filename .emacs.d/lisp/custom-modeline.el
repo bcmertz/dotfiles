@@ -15,6 +15,9 @@
   (setq doom-modeline-buffer-encoding nil)
   (line-number-mode)
   (column-number-mode)
+  (setq doom-modeline-selection-info t)
+  (setq doom-modeline-enable-word-count t)
+  (setq doom-modeline-continuous-word-count-modes '(text-mode gfm-mode org-mode))
   :init
   (defface doom-modeline-bar-inactive
     '((t (:background unspecified)))
