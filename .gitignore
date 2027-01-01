@@ -45,6 +45,7 @@
 !.config/mpd/*
 !.config/eww/*
 !.config/mpv/*
+!.config/sudo/*
 !.config/gtk3/*
 !.config/htop/*
 !.config/sway/*
