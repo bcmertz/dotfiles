@@ -11,7 +11,6 @@
   (setq truncate-lines nil)
   ;; C-e goes to the end of the visual line not the logical line
   (turn-on-visual-line-mode)
-  (message "Here")
   ;; no hl-line-mode locally
   (setq-local global-hl-line-mode nil)
   ;; line cursor instead of box
