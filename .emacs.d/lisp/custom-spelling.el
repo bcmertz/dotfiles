@@ -29,9 +29,16 @@
   (setq ispell-personal-dictionary (expand-file-name (concat "ispell/" ispell-dictionary ".pws")
                                                      user-emacs-directory))
   (which-key-add-key-based-replacements "C-c i" "spell checking")
-  :bind (("C-c i d" . ispell-change-dictionary)
+  :bind (("C-c i c" . ispell-change-dictionary)
          ("C-c i k" . ispell-kill-ispell)
          ("C-c i r" . ispell-region)))
+
+(use-package dictionary
+  :straight (:type built-in)
+  :bind (("C-c i d" . dictionary-lookup-definition) ;; word at point
+         ("C-c i D" . dictionary-search)) ;; type word into prompt
+  :config
+  (setq dictionary-server "localhost"))
 
 (use-package flyspell
   :straight (:type built-in)

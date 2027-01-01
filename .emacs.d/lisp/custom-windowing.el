@@ -100,6 +100,7 @@
              '((or (major-mode . embark-collect-mode)
                    (major-mode . occur-mode)
                    (major-mode . comint-mode)
+                   "^\\*Dictionary\\*"
                    (major-mode . grep-mode))
                (display-buffer-reuse-window
                 display-buffer-in-side-window)
