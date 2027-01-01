@@ -33,6 +33,7 @@
          ("C-c i k" . ispell-kill-ispell)
          ("C-c i r" . ispell-region)))
 
+;; https://www.masteringemacs.org/article/wordsmithing-in-emacs
 (use-package dictionary
   :straight (:type built-in)
   :bind (("C-c i d" . dictionary-lookup-definition) ;; word at point
